@@ -1,0 +1,4 @@
+15:14:47 | INFO | Entering pincode
+15:14:47 | INFO | Excecuting for search method
+15:14:53 | INFO | Scrolling
+15:14:57 | INFO | Extracting

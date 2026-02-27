@@ -1,0 +1,22 @@
+14:31:06 | INFO | Entering pincode
+14:31:07 | INFO | Excecuting for search method
+14:31:13 | INFO | Scrolling
+14:31:17 | INFO | Extracting
+14:31:33 | INFO | Scrolling
+14:31:37 | INFO | Extracting
+14:31:52 | INFO | Scrolling
+14:31:58 | INFO | Extracting
+14:32:12 | INFO | Scrolling
+14:32:20 | INFO | Extracting
+14:32:31 | INFO | Scrolling
+14:32:37 | INFO | Extracting
+14:32:48 | INFO | Scrolling
+14:32:53 | INFO | Extracting
+14:33:06 | INFO | Entering pincode
+14:33:06 | INFO | Excecuting for search method
+14:33:12 | INFO | Scrolling
+14:33:17 | INFO | Extracting
+14:33:27 | INFO | Scrolling
+14:33:34 | INFO | Extracting
+14:33:45 | INFO | Scrolling
+14:33:53 | INFO | Extracting

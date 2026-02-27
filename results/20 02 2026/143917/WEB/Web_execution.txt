@@ -1,0 +1,70 @@
+14:39:24 | INFO | Entering pincode
+14:39:26 | INFO | Excecuting for search method
+14:39:32 | INFO | Scrolling
+14:39:36 | INFO | Extracting
+14:39:48 | INFO | Scrolling
+14:39:54 | INFO | Extracting
+14:40:05 | INFO | Scrolling
+14:40:13 | INFO | Extracting
+14:40:26 | INFO | Scrolling
+14:40:34 | INFO | Extracting
+14:40:45 | INFO | Scrolling
+14:40:51 | INFO | Extracting
+14:41:01 | INFO | Scrolling
+14:41:08 | INFO | Extracting
+14:41:15 | INFO | Entering pincode
+14:41:16 | INFO | Excecuting for search method
+14:41:22 | INFO | Scrolling
+14:41:26 | INFO | Extracting
+14:41:42 | INFO | Scrolling
+14:41:48 | INFO | Extracting
+14:42:05 | INFO | Scrolling
+14:42:12 | INFO | Extracting
+14:42:26 | INFO | Scrolling
+14:42:34 | INFO | Extracting
+14:42:46 | INFO | Scrolling
+14:42:52 | INFO | Extracting
+14:43:03 | INFO | Scrolling
+14:43:07 | INFO | Extracting
+14:43:17 | INFO | Entering pincode
+14:43:18 | INFO | Excecuting for search method
+14:43:24 | INFO | Scrolling
+14:43:28 | INFO | Extracting
+14:43:40 | INFO | Scrolling
+14:43:44 | INFO | Extracting
+14:43:56 | INFO | Scrolling
+14:44:00 | INFO | Extracting
+14:44:12 | INFO | Scrolling
+14:44:16 | INFO | Extracting
+14:44:28 | INFO | Scrolling
+14:44:32 | INFO | Extracting
+14:44:44 | INFO | Scrolling
+14:44:48 | INFO | Extracting
+14:44:59 | INFO | Entering pincode
+14:45:00 | INFO | Excecuting for search method
+14:45:06 | INFO | Scrolling
+14:45:10 | INFO | Extracting
+14:45:26 | INFO | Scrolling
+14:45:33 | INFO | Extracting
+14:45:51 | INFO | Scrolling
+14:45:55 | INFO | Extracting
+14:46:09 | INFO | Scrolling
+14:46:17 | INFO | Extracting
+14:46:28 | INFO | Scrolling
+14:46:34 | INFO | Extracting
+14:46:44 | INFO | Scrolling
+14:46:48 | INFO | Extracting
+14:46:58 | INFO | Entering pincode
+14:46:59 | INFO | Excecuting for search method
+14:47:04 | INFO | Scrolling
+14:47:08 | INFO | Extracting
+14:47:24 | INFO | Scrolling
+14:47:30 | INFO | Extracting
+14:47:47 | INFO | Scrolling
+14:47:53 | INFO | Extracting
+14:48:06 | INFO | Scrolling
+14:48:15 | INFO | Extracting
+14:48:25 | INFO | Scrolling
+14:48:31 | INFO | Extracting
+14:48:42 | INFO | Scrolling
+14:48:46 | INFO | Extracting
